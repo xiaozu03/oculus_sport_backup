@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Backup\\New\\MobileApp\\oculus_sport\\oculus_sport\\oculus_sport.csproj": {}
+    "C:\\Users\\jianh\\Desktop\\oculus_sport\\oculus_sport\\oculus_sport.csproj": {}
   },
   "projects": {
-    "C:\\Backup\\New\\MobileApp\\oculus_sport\\oculus_sport\\oculus_sport.csproj": {
+    "C:\\Users\\jianh\\Desktop\\oculus_sport\\oculus_sport\\oculus_sport.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Backup\\New\\MobileApp\\oculus_sport\\oculus_sport\\oculus_sport.csproj",
+        "projectUniqueName": "C:\\Users\\jianh\\Desktop\\oculus_sport\\oculus_sport\\oculus_sport.csproj",
         "projectName": "oculus_sport",
-        "projectPath": "C:\\Backup\\New\\MobileApp\\oculus_sport\\oculus_sport\\oculus_sport.csproj",
+        "projectPath": "C:\\Users\\jianh\\Desktop\\oculus_sport\\oculus_sport\\oculus_sport.csproj",
         "packagesPath": "C:\\Users\\jianh\\.nuget\\packages\\",
-        "outputPath": "C:\\Backup\\New\\MobileApp\\oculus_sport\\oculus_sport\\obj\\",
+        "outputPath": "C:\\Users\\jianh\\Desktop\\oculus_sport\\oculus_sport\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [
@@ -69,19 +69,15 @@
           "dependencies": {
             "CommunityToolkit.Maui": {
               "target": "Package",
-              "version": "[12.2.0, )"
+              "version": "[9.0.0, )"
             },
             "CommunityToolkit.Mvvm": {
               "target": "Package",
-              "version": "[8.4.0, )"
-            },
-            "FirebaseAuthentication.net": {
-              "target": "Package",
-              "version": "[4.1.0, )"
+              "version": "[8.2.2, )"
             },
             "Microsoft.Extensions.Logging.Debug": {
               "target": "Package",
-              "version": "[9.0.5, )"
+              "version": "[9.0.0, )"
             },
             "Microsoft.Maui.Controls": {
               "target": "Package",
@@ -92,6 +88,18 @@
               "target": "Package",
               "version": "[9.0.10, )",
               "autoReferenced": true
+            },
+            "Plugin.Firebase": {
+              "target": "Package",
+              "version": "[2.0.6, )"
+            },
+            "SQLitePCLRaw.bundle_green": {
+              "target": "Package",
+              "version": "[2.1.8, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.9.172, )"
             }
           },
           "imports": [
@@ -120,19 +128,15 @@
           "dependencies": {
             "CommunityToolkit.Maui": {
               "target": "Package",
-              "version": "[12.2.0, )"
+              "version": "[9.0.0, )"
             },
             "CommunityToolkit.Mvvm": {
               "target": "Package",
-              "version": "[8.4.0, )"
-            },
-            "FirebaseAuthentication.net": {
-              "target": "Package",
-              "version": "[4.1.0, )"
+              "version": "[8.2.2, )"
             },
             "Microsoft.Extensions.Logging.Debug": {
               "target": "Package",
-              "version": "[9.0.5, )"
+              "version": "[9.0.0, )"
             },
             "Microsoft.Maui.Controls": {
               "target": "Package",
@@ -143,6 +147,18 @@
               "target": "Package",
               "version": "[9.0.10, )",
               "autoReferenced": true
+            },
+            "Plugin.Firebase": {
+              "target": "Package",
+              "version": "[2.0.6, )"
+            },
+            "SQLitePCLRaw.bundle_green": {
+              "target": "Package",
+              "version": "[2.1.8, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.9.172, )"
             }
           },
           "imports": [
@@ -171,19 +187,15 @@
           "dependencies": {
             "CommunityToolkit.Maui": {
               "target": "Package",
-              "version": "[12.2.0, )"
+              "version": "[9.0.0, )"
             },
             "CommunityToolkit.Mvvm": {
               "target": "Package",
-              "version": "[8.4.0, )"
-            },
-            "FirebaseAuthentication.net": {
-              "target": "Package",
-              "version": "[4.1.0, )"
+              "version": "[8.2.2, )"
             },
             "Microsoft.Extensions.Logging.Debug": {
               "target": "Package",
-              "version": "[9.0.5, )"
+              "version": "[9.0.0, )"
             },
             "Microsoft.Maui.Controls": {
               "target": "Package",
@@ -194,6 +206,18 @@
               "target": "Package",
               "version": "[9.0.10, )",
               "autoReferenced": true
+            },
+            "Plugin.Firebase": {
+              "target": "Package",
+              "version": "[2.0.6, )"
+            },
+            "SQLitePCLRaw.bundle_green": {
+              "target": "Package",
+              "version": "[2.1.8, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.9.172, )"
             }
           },
           "imports": [
@@ -223,23 +247,31 @@
           "dependencies": {
             "CommunityToolkit.Maui": {
               "target": "Package",
-              "version": "[12.2.0, )"
+              "version": "[9.0.0, )"
             },
             "CommunityToolkit.Mvvm": {
               "target": "Package",
-              "version": "[8.4.0, )"
-            },
-            "FirebaseAuthentication.net": {
-              "target": "Package",
-              "version": "[4.1.0, )"
+              "version": "[8.2.2, )"
             },
             "Microsoft.Extensions.Logging.Debug": {
               "target": "Package",
-              "version": "[9.0.5, )"
+              "version": "[9.0.0, )"
             },
             "Microsoft.Maui.Controls": {
               "target": "Package",
               "version": "[9.0.111, )"
+            },
+            "Plugin.Firebase": {
+              "target": "Package",
+              "version": "[2.0.6, )"
+            },
+            "SQLitePCLRaw.bundle_green": {
+              "target": "Package",
+              "version": "[2.1.8, )"
+            },
+            "sqlite-net-pcl": {
+              "target": "Package",
+              "version": "[1.9.172, )"
             }
           },
           "imports": [

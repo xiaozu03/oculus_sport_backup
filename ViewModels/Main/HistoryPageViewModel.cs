@@ -3,13 +3,16 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using oculus_sport.Models;
 using oculus_sport.Services;
+using oculus_sport.Services.Storage; 
 using oculus_sport.ViewModels.Base;
 
 namespace oculus_sport.ViewModels.Main;
 
 public partial class HistoryPageViewModel : BaseViewModel
 {
-    private readonly IBookingService _bookingService;
+    private readonly IBookingService _firebaseService;
+    private readonly LocalDatabaseService _localService; 
+    private readonly Services.Other.ConnectivityService _connectivity;
 
     [ObservableProperty]
     private ObservableCollection<Booking> _myBookings = new();
@@ -17,9 +20,11 @@ public partial class HistoryPageViewModel : BaseViewModel
     [ObservableProperty]
     private bool _hasNoBookings;
 
-    public HistoryPageViewModel(IBookingService bookingService)
+    public HistoryPageViewModel(IBookingService firebase, LocalDatabaseService local, Services.Other.ConnectivityService conn)
     {
-        _bookingService = bookingService;
+        _firebaseService = firebase;
+        _localService = local;
+        _connectivity = conn;
         Title = "Booking History";
     }
 
@@ -29,19 +34,55 @@ public partial class HistoryPageViewModel : BaseViewModel
         if (IsBusy) return;
         IsBusy = true;
 
-        // 1. Fetch data
-        var list = await _bookingService.GetUserBookingsAsync("Tony");
-
-        // 2. Clear and Add
-        MyBookings.Clear();
-        foreach (var item in list)
+        try
         {
-            MyBookings.Add(item);
+            List<Booking> bookings;
+
+            if (_connectivity.IsConnected())
+            {
+                // ONLINE: Fetch from Firebase (mock service for now)
+                bookings = await _firebaseService.GetUserBookingsAsync("Tony");
+
+                // Cache locally
+                await _localService.SaveBookingsAsync(bookings);
+            }
+            else
+            {
+                // OFFLINE: Fetch from SQLite
+                bookings = await _localService.GetBookingsAsync();
+
+                if (bookings.Count > 0)
+                    await Shell.Current.DisplayAlert("Offline Mode", "Showing cached history.", "OK");
+            }
+
+            MyBookings.Clear();
+            foreach (var b in bookings)
+            {
+                MyBookings.Add(b);
+            }
+
+            HasNoBookings = MyBookings.Count == 0;
         }
+        catch (Exception ex)
+        {
+            await Shell.Current.DisplayAlert("Error", $"Failed to load bookings: {ex.Message}", "OK");
+        }
+        finally
+        {
+            IsBusy = false;
+        }
+    }
 
-        // 3. Update Empty State
-        HasNoBookings = MyBookings.Count == 0;
+    [RelayCommand]
+    async Task ViewBookingDetails(Booking booking)
+    {
+        if (booking == null) return;
 
-        IsBusy = false;
+        var navigationParameter = new Dictionary<string, object>
+        {
+            { "Booking", booking }
+        };
+
+        await Shell.Current.GoToAsync("BookingSuccessPage", navigationParameter);
     }
 }

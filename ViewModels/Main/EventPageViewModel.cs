@@ -28,7 +28,7 @@ public partial class EventPageViewModel : BaseViewModel
                 Description = "Join the biggest campus tournament of the year! Registration ends soon.",
                 DateDisplay = "Nov 12",
                 IsNew = true,
-                ImageUrl = "pingpong_court.png"
+                ImageUrl = "pingpong_court.jpg"
             },
             new SportEvent
             {
@@ -36,7 +36,7 @@ public partial class EventPageViewModel : BaseViewModel
                 Description = "Tennis Court A will be closed for resurfacing this weekend.",
                 DateDisplay = "2 days ago",
                 IsNew = false,
-                ImageUrl = "pingpong_court.png"
+                ImageUrl = "pingpong_court.jpg"
             },
             new SportEvent
             {
@@ -44,7 +44,7 @@ public partial class EventPageViewModel : BaseViewModel
                 Description = "Free coaching session for beginners. Equipment provided.",
                 DateDisplay = "Oct 30",
                 IsNew = false,
-                ImageUrl = "pingpong_court.png"
+                ImageUrl = "pingpong_court.jpg"
             }
         };
     }

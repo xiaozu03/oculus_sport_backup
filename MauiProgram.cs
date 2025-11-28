@@ -8,6 +8,13 @@ using oculus_sport.ViewModels.Main;
 using oculus_sport.Views.Auth;
 using oculus_sport.Views.Main;
 
+// These using statements are for Firebase initialization and service
+using Plugin.Firebase;
+using Plugin.Firebase.Auth;
+using Plugin.Firebase.Firestore;
+using Plugin.Firebase.CloudMessaging;
+using Plugin.Firebase.Storage;
+
 namespace oculus_sport;
 
 public static class MauiProgram
@@ -17,21 +24,29 @@ public static class MauiProgram
         var builder = MauiApp.CreateBuilder();
         builder
             .UseMauiApp<App>()
-            .UseMauiCommunityToolkit() // Initialize Community Toolkit
+            .UseMauiCommunityToolkit()
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                 fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
             });
 
-        // 1. Services (Singletons)
+        // ---------------------------------------------------------
+        // ❗ FIREBASE INIT (Commented out for stability)
+        //    The platform-specific setup (MainActivity.cs / AppDelegate.cs)
+        //    must be completed by the backend engineer before this is uncommented.
+        // ---------------------------------------------------------
+        // CrossFirebase.Initialize(); 
+        // ---------------------------------------------------------
+
+        // 1. Services
         builder.Services.AddSingleton<IAuthService, FirebaseAuthService>();
-        // We use FirebaseDataService as the IDatabaseService implementation
         builder.Services.AddSingleton<IDatabaseService, FirebaseDataService>();
         builder.Services.AddSingleton<Services.Other.ConnectivityService>();
         builder.Services.AddSingleton<IBookingService, BookingService>();
+        builder.Services.AddSingleton<LocalDatabaseService>();
 
-        // 2. ViewModels (Transient - created when needed)
+        // 2. ViewModels
         builder.Services.AddTransient<LoginPageViewModel>();
         builder.Services.AddTransient<SignUpPageViewModel>();
         builder.Services.AddTransient<HomePageViewModel>();
@@ -39,17 +54,20 @@ public static class MauiProgram
         builder.Services.AddTransient<EventPageViewModel>();
         builder.Services.AddTransient<ProfilePageViewModel>();
         builder.Services.AddTransient<HistoryPageViewModel>();
+
+        // Booking Flow
         builder.Services.AddTransient<BookingViewModel>();
         builder.Services.AddTransient<BookingDetailsViewModel>();
-        builder.Services.AddTransient<BookingDetailsPage>();
         builder.Services.AddTransient<BookingConfirmationViewModel>();
-        builder.Services.AddTransient<BookingConfirmationPage>();
         builder.Services.AddTransient<BookingSuccessViewModel>();
-        builder.Services.AddTransient<BookingSuccessPage>();
-        builder.Services.AddTransient<EventDetailsViewModel>();
-        builder.Services.AddTransient<EventDetailsPage>();
 
-        // 3. Views (Transient)
+        // Events
+        builder.Services.AddTransient<EventDetailsViewModel>();
+
+        // Notifications (NEW)
+        builder.Services.AddTransient<NotificationPageViewModel>();
+
+        // 3. Views
         builder.Services.AddTransient<LoginPage>();
         builder.Services.AddTransient<SignUpPage>();
         builder.Services.AddTransient<HomePage>();
@@ -57,7 +75,18 @@ public static class MauiProgram
         builder.Services.AddTransient<EventPage>();
         builder.Services.AddTransient<ProfilePage>();
         builder.Services.AddTransient<HistoryPage>();
+
+        // Booking Flow Pages
         builder.Services.AddTransient<BookingPage>();
+        builder.Services.AddTransient<BookingDetailsPage>();
+        builder.Services.AddTransient<BookingConfirmationPage>();
+        builder.Services.AddTransient<BookingSuccessPage>();
+
+        // Events
+        builder.Services.AddTransient<EventDetailsPage>();
+
+        // Notifications (NEW)
+        builder.Services.AddTransient<NotificationPage>();
 
 #if DEBUG
         builder.Logging.AddDebug();

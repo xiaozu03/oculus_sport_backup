@@ -9,14 +9,13 @@ public partial class AppShell : Shell
     {
         InitializeComponent();
 
-        // Register Detail Routes (Pages that are NOT in the bottom tab bar)
-        // These allow you to use Shell.Current.GoToAsync(nameof(Page))
         Routing.RegisterRoute(nameof(BookingPage), typeof(BookingPage));
         Routing.RegisterRoute(nameof(SignUpPage), typeof(SignUpPage));
         Routing.RegisterRoute(nameof(LoginPage), typeof(LoginPage));
-        Routing.RegisterRoute("BookingDetailsPage", typeof(BookingDetailsPage));
-        Routing.RegisterRoute("BookingConfirmationPage", typeof(BookingConfirmationPage));
-        Routing.RegisterRoute("BookingSuccessPage", typeof(BookingSuccessPage));
+        Routing.RegisterRoute(nameof(BookingDetailsPage), typeof(BookingDetailsPage));
+        Routing.RegisterRoute(nameof(BookingConfirmationPage), typeof(BookingConfirmationPage));
+        Routing.RegisterRoute(nameof(BookingSuccessPage), typeof(BookingSuccessPage));
         Routing.RegisterRoute(nameof(EventDetailsPage), typeof(EventDetailsPage));
+        Routing.RegisterRoute(nameof(NotificationPage), typeof(NotificationPage)); 
     }
 }

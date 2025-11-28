@@ -4,11 +4,12 @@ namespace oculus_sport.Models;
 
 public partial class TimeSlot : ObservableObject
 {
-    public string TimeRange { get; set; } = string.Empty; // e.g., "10:00 - 11:00"
+    // The missing property causing the error
+    public string TimeRange { get; set; } = string.Empty;
+
     public TimeSpan StartTime { get; set; }
     public bool IsAvailable { get; set; } = true;
 
-    // Using private field for selection state (Standard Toolkit syntax)
     [ObservableProperty]
     private bool _isSelected;
 }

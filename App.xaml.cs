@@ -1,15 +1,31 @@
-﻿namespace oculus_sport
-{
-    public partial class App : Application
-    {
-        public App()
-        {
-            InitializeComponent();
-        }
+﻿using oculus_sport.Services.Storage;
 
-        protected override Window CreateWindow(IActivationState? activationState)
+namespace oculus_sport;
+
+public partial class App : Application
+{
+    public App()
+    {
+        InitializeComponent();
+
+        // Force Light Theme on Startup
+        UserAppTheme = AppTheme.Light;
+
+        MainPage = new AppShell();
+    }
+
+    protected override async void OnStart()
+    {
+        var current = Connectivity.NetworkAccess;
+
+        if (current != NetworkAccess.Internet)
         {
-            return new Window(new AppShell());
+            // Offline Mode Logic
+            string cachedUser = Preferences.Get("LastUserId", string.Empty);
+            if (!string.IsNullOrEmpty(cachedUser))
+            {
+                await Shell.Current.GoToAsync("//HistoryPage");
+            }
         }
     }
 }

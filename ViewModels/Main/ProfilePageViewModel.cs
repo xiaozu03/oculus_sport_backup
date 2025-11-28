@@ -9,7 +9,6 @@ public partial class ProfilePageViewModel : BaseViewModel
 {
     private readonly IAuthService _authService;
 
-    // These would eventually come from a User Service
     [ObservableProperty]
     private string _name = "Tony Choo";
 
@@ -19,10 +18,21 @@ public partial class ProfilePageViewModel : BaseViewModel
     [ObservableProperty]
     private string _email = "tony@student.uts.edu.my";
 
+    [ObservableProperty]
+    private bool _isDarkMode;
+
     public ProfilePageViewModel(IAuthService authService)
     {
         _authService = authService;
         Title = "My Profile";
+
+        // Check current theme
+        IsDarkMode = Application.Current.UserAppTheme == AppTheme.Dark;
+    }
+
+    partial void OnIsDarkModeChanged(bool value)
+    {
+        Application.Current.UserAppTheme = value ? AppTheme.Dark : AppTheme.Light;
     }
 
     [RelayCommand]
@@ -32,8 +42,8 @@ public partial class ProfilePageViewModel : BaseViewModel
         if (confirm)
         {
             _authService.Logout();
-            // Navigate back to Login Page (Absolute Route to clear stack)
-            await Shell.Current.GoToAsync("//LoginPage");
+            // Navigate to Sign Up Page (Absolute Route to clear stack)
+            await Shell.Current.GoToAsync("//SignUpPage");
         }
     }
 }

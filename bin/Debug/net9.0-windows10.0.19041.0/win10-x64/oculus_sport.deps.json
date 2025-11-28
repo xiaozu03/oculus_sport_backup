@@ -9,11 +9,13 @@
     ".NETCoreApp,Version=v9.0/win10-x64": {
       "oculus_sport/1.0": {
         "dependencies": {
-          "CommunityToolkit.Maui": "12.2.0",
-          "CommunityToolkit.Mvvm": "8.4.0",
-          "FirebaseAuthentication.net": "4.1.0",
-          "Microsoft.Extensions.Logging.Debug": "9.0.5",
+          "CommunityToolkit.Maui": "9.0.0",
+          "CommunityToolkit.Mvvm": "8.2.2",
+          "Microsoft.Extensions.Logging.Debug": "9.0.0",
           "Microsoft.Maui.Controls": "9.0.111",
+          "Plugin.Firebase": "2.0.6",
+          "SQLitePCLRaw.bundle_green": "2.1.8",
+          "sqlite-net-pcl": "1.9.172",
           "Microsoft.Web.WebView2.Core.Projection": "1.0.3179.45",
           "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.57"
         },
@@ -33,47 +35,37 @@
           }
         }
       },
-      "CommunityToolkit.Maui/12.2.0": {
+      "CommunityToolkit.Maui/9.0.0": {
         "dependencies": {
-          "CommunityToolkit.Maui.Core": "12.2.0",
-          "Microsoft.Maui.Controls": "9.0.111"
+          "CommunityToolkit.Maui.Core": "9.0.0",
+          "Microsoft.Maui.Controls": "9.0.111",
+          "Microsoft.Maui.Controls.Compatibility": "8.0.14"
         },
         "runtime": {
-          "lib/net9.0-windows10.0.19041/CommunityToolkit.Maui.dll": {
-            "assemblyVersion": "12.2.0.0",
-            "fileVersion": "12.2.0.0"
+          "lib/net8.0-windows10.0.19041/CommunityToolkit.Maui.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
-      "CommunityToolkit.Maui.Core/12.2.0": {
+      "CommunityToolkit.Maui.Core/9.0.0": {
         "dependencies": {
           "Microsoft.Maui.Core": "9.0.111",
           "Microsoft.Maui.Essentials": "9.0.111",
-          "System.Speech": "9.0.5"
+          "System.Speech": "8.0.0"
         },
         "runtime": {
-          "lib/net9.0-windows10.0.19041/CommunityToolkit.Maui.Core.dll": {
-            "assemblyVersion": "12.2.0.0",
-            "fileVersion": "12.2.0.0"
+          "lib/net8.0-windows10.0.19041/CommunityToolkit.Maui.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
-      "CommunityToolkit.Mvvm/8.4.0": {
+      "CommunityToolkit.Mvvm/8.2.2": {
         "runtime": {
-          "lib/net8.0-windows10.0.17763/CommunityToolkit.Mvvm.dll": {
-            "assemblyVersion": "8.4.0.0",
-            "fileVersion": "8.4.0.1"
-          }
-        }
-      },
-      "FirebaseAuthentication.net/4.1.0": {
-        "dependencies": {
-          "Newtonsoft.Json": "13.0.2"
-        },
-        "runtime": {
-          "lib/netstandard2.0/Firebase.Auth.dll": {
-            "assemblyVersion": "4.1.0.0",
-            "fileVersion": "4.1.0.0"
+          "lib/net6.0/CommunityToolkit.Mvvm.dll": {
+            "assemblyVersion": "8.2.0.0",
+            "fileVersion": "8.2.2.1"
           }
         }
       },
@@ -143,7 +135,7 @@
           }
         }
       },
-      "Microsoft.Extensions.Logging.Debug/9.0.5": {
+      "Microsoft.Extensions.Logging.Debug/9.0.0": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
           "Microsoft.Extensions.Logging": "9.0.8",
@@ -152,7 +144,7 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Debug.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.525.21509"
+            "fileVersion": "9.0.24.52809"
           }
         }
       },
@@ -212,6 +204,20 @@
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "9.0.111",
           "Microsoft.Maui.Controls.Xaml": "9.0.111"
+        }
+      },
+      "Microsoft.Maui.Controls.Compatibility/8.0.14": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.8",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
+          "Microsoft.Maui.Controls.Core": "9.0.111",
+          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+        },
+        "runtime": {
+          "lib/net8.0-windows10.0.19041/Microsoft.Maui.Controls.Compatibility.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "8.0.10.4"
+          }
         }
       },
       "Microsoft.Maui.Controls.Core/9.0.111": {
@@ -528,19 +534,188 @@
           }
         }
       },
-      "Newtonsoft.Json/13.0.2": {
+      "Plugin.Firebase/2.0.6": {
+        "dependencies": {
+          "Plugin.Firebase.Analytics": "2.0.1",
+          "Plugin.Firebase.Auth": "2.0.4",
+          "Plugin.Firebase.CloudMessaging": "2.0.3",
+          "Plugin.Firebase.Core": "2.0.1",
+          "Plugin.Firebase.Crashlytics": "2.0.1",
+          "Plugin.Firebase.DynamicLinks": "2.0.1",
+          "Plugin.Firebase.Firestore": "2.0.4",
+          "Plugin.Firebase.Functions": "2.0.1",
+          "Plugin.Firebase.RemoteConfig": "2.0.1",
+          "Plugin.Firebase.Storage": "2.0.1"
+        },
         "runtime": {
-          "lib/net6.0/Newtonsoft.Json.dll": {
-            "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.2.27524"
+          "lib/net6.0/Plugin.Firebase.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
-      "System.Speech/9.0.5": {
+      "Plugin.Firebase.Analytics/2.0.1": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
         "runtime": {
-          "runtimes/win/lib/net9.0/System.Speech.dll": {
-            "assemblyVersion": "9.0.0.5",
-            "fileVersion": "9.0.525.21509"
+          "lib/net6.0/Plugin.Firebase.Analytics.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Auth/2.0.4": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Auth.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.CloudMessaging/2.0.3": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.CloudMessaging.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Core/2.0.1": {
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Crashlytics/2.0.1": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Crashlytics.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.DynamicLinks/2.0.1": {
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.DynamicLinks.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Firestore/2.0.4": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Firestore.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Functions/2.0.1": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Functions.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.RemoteConfig/2.0.1": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.RemoteConfig.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Plugin.Firebase.Storage/2.0.1": {
+        "dependencies": {
+          "Plugin.Firebase.Core": "2.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Plugin.Firebase.Storage.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "sqlite-net-pcl/1.9.172": {
+        "dependencies": {
+          "SQLitePCLRaw.bundle_green": "2.1.8"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLite-net.dll": {
+            "assemblyVersion": "1.9.172.0",
+            "fileVersion": "1.9.172.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.bundle_green/2.1.8": {
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.8",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.1.8"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
+            "assemblyVersion": "2.1.8.2226",
+            "fileVersion": "2.1.8.2226"
+          }
+        }
+      },
+      "SQLitePCLRaw.core/2.1.8": {
+        "dependencies": {
+          "System.Memory": "4.5.3"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
+            "assemblyVersion": "2.1.8.2226",
+            "fileVersion": "2.1.8.2226"
+          }
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlite3/2.1.8": {
+        "native": {
+          "runtimes/win-x64/native/e_sqlite3.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.provider.e_sqlite3/2.1.8": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.8"
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
+            "assemblyVersion": "2.1.8.2226",
+            "fileVersion": "2.1.8.2226"
+          }
+        }
+      },
+      "System.Memory/4.5.3": {},
+      "System.Speech/8.0.0": {
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.Speech.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -565,33 +740,26 @@
       "serviceable": false,
       "sha512": ""
     },
-    "CommunityToolkit.Maui/12.2.0": {
+    "CommunityToolkit.Maui/9.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-hvS8bGWK9bVuZ7TnfLfgD0mv4AOfDvlSqImPrN/HHWqx6eatj9yOXVrVClhcO1vR8eu0cl4og6MrhW7Rh+mBGw==",
-      "path": "communitytoolkit.maui/12.2.0",
-      "hashPath": "communitytoolkit.maui.12.2.0.nupkg.sha512"
+      "sha512": "sha512-G1z3FFAokpu18rDt4L2SZj827xIzqOv7PLq54Lxx46/57zUa8QjVTRTowl6s1qAeSW9r4XyFwnTb1sY1KOnzWg==",
+      "path": "communitytoolkit.maui/9.0.0",
+      "hashPath": "communitytoolkit.maui.9.0.0.nupkg.sha512"
     },
-    "CommunityToolkit.Maui.Core/12.2.0": {
+    "CommunityToolkit.Maui.Core/9.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-dZSchcT3VmjBC8K//QAMbYF22XxHmn/TdF0rDcBoZSJ66VkuDycXtj7pYmuONCNoSxpiFsXjNgUQkPjbRZAciw==",
-      "path": "communitytoolkit.maui.core/12.2.0",
-      "hashPath": "communitytoolkit.maui.core.12.2.0.nupkg.sha512"
+      "sha512": "sha512-wzOYHQPs5yokoYyoCm2Ri5RDEkDmnvSklotzp0M4jfOE5M0ZPmCDvEVUJpVzZR9J5cudPlsL3Hh1cK3QzQd2NQ==",
+      "path": "communitytoolkit.maui.core/9.0.0",
+      "hashPath": "communitytoolkit.maui.core.9.0.0.nupkg.sha512"
     },
-    "CommunityToolkit.Mvvm/8.4.0": {
+    "CommunityToolkit.Mvvm/8.2.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-tqVU8yc/ADO9oiTRyTnwhFN68hCwvkliMierptWOudIAvWY1mWCh5VFh+guwHJmpMwfg0J0rY+yyd5Oy7ty9Uw==",
-      "path": "communitytoolkit.mvvm/8.4.0",
-      "hashPath": "communitytoolkit.mvvm.8.4.0.nupkg.sha512"
-    },
-    "FirebaseAuthentication.net/4.1.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-pShi5v9cvT5bUWZDm261lO4uxJHvzOvpj46YHrL3uCB1WBeyCIcpoVakAQ2xHTu1dpmV86/BzSNRpqIGNp860g==",
-      "path": "firebaseauthentication.net/4.1.0",
-      "hashPath": "firebaseauthentication.net.4.1.0.nupkg.sha512"
+      "sha512": "sha512-r0g0k9tGYdrnz8R7T3x5UiokDffeevzK/2P/9SBL6fqLgN8B157MIi/bVUWI1KAz6ZorZrK9AdABCWUeXZZsvA==",
+      "path": "communitytoolkit.mvvm/8.2.2",
+      "hashPath": "communitytoolkit.mvvm.8.2.2.nupkg.sha512"
     },
     "Microsoft.Extensions.Configuration/9.0.8": {
       "type": "package",
@@ -635,12 +803,12 @@
       "path": "microsoft.extensions.logging.abstractions/9.0.8",
       "hashPath": "microsoft.extensions.logging.abstractions.9.0.8.nupkg.sha512"
     },
-    "Microsoft.Extensions.Logging.Debug/9.0.5": {
+    "Microsoft.Extensions.Logging.Debug/9.0.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-IyosWdl/NM2LP72zlavSpkZyd1SczzJ+8J4LImlKWF8w/JEbqJuSJey79Wd1lJGsDj7Cik8y4CD1T2mXMIhEVA==",
-      "path": "microsoft.extensions.logging.debug/9.0.5",
-      "hashPath": "microsoft.extensions.logging.debug.9.0.5.nupkg.sha512"
+      "sha512": "sha512-4wGlHsrLhYjLw4sFkfRixu2w4DK7dv60OjbvgbLGhUJk0eUPxYHhnszZ/P18nnAkfrPryvtOJ3ZTVev0kpqM6A==",
+      "path": "microsoft.extensions.logging.debug/9.0.0",
+      "hashPath": "microsoft.extensions.logging.debug.9.0.0.nupkg.sha512"
     },
     "Microsoft.Extensions.Options/9.0.8": {
       "type": "package",
@@ -683,6 +851,13 @@
       "sha512": "sha512-4s5drnlstylNE4fCtwvMZsV1RE4TmNygIkd2dsIN3kCsItrV1kKOnDU6voB+sYKeAWQplJL5eTqCcROD3xihLg==",
       "path": "microsoft.maui.controls.build.tasks/9.0.111",
       "hashPath": "microsoft.maui.controls.build.tasks.9.0.111.nupkg.sha512"
+    },
+    "Microsoft.Maui.Controls.Compatibility/8.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XeDdpsxQHhwbAlT8W5R6QBNpRa8Z31nqE/IXuchYW/Q4a6O+OlZS01LxdhhcLvWy2qGnx2hRIYvojdFTpAvnfA==",
+      "path": "microsoft.maui.controls.compatibility/8.0.14",
+      "hashPath": "microsoft.maui.controls.compatibility.8.0.14.nupkg.sha512"
     },
     "Microsoft.Maui.Controls.Core/9.0.111": {
       "type": "package",
@@ -754,19 +929,131 @@
       "path": "microsoft.windowsappsdk/1.7.250606001",
       "hashPath": "microsoft.windowsappsdk.1.7.250606001.nupkg.sha512"
     },
-    "Newtonsoft.Json/13.0.2": {
+    "Plugin.Firebase/2.0.6": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-R2pZ3B0UjeyHShm9vG+Tu0EBb2lC8b0dFzV9gVn50ofHXh9Smjk6kTn7A/FdAsC8B5cKib1OnGYOXxRBz5XQDg==",
-      "path": "newtonsoft.json/13.0.2",
-      "hashPath": "newtonsoft.json.13.0.2.nupkg.sha512"
+      "sha512": "sha512-rqexB0rptn9JZ0AlVUYKbMnW9RtMwTKLSTeIppSAc4n4qhjO9/Pw2M/AvFLTuLVOG/L/ndJeMW7TwC8OwQ9W8w==",
+      "path": "plugin.firebase/2.0.6",
+      "hashPath": "plugin.firebase.2.0.6.nupkg.sha512"
     },
-    "System.Speech/9.0.5": {
+    "Plugin.Firebase.Analytics/2.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-nPZ2rcEVaZlxaLwBamFzz8f5MVM7Y08kzmDbcedXgeSWCGS9NN8mFjSsuTZm3W5pQLI4QhHmcu4h7A0Wf+cD/Q==",
-      "path": "system.speech/9.0.5",
-      "hashPath": "system.speech.9.0.5.nupkg.sha512"
+      "sha512": "sha512-gvv56ERzNkIyOd1IyliWkbJZcL4xr2GyklKmFKOXqt4t4wKnWhRM6Hv8fpGs/UEmifB9y+8a+HGreQLomidxCg==",
+      "path": "plugin.firebase.analytics/2.0.1",
+      "hashPath": "plugin.firebase.analytics.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.Auth/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g+kzEoxt3GjBvQgKa2OjbXcSgVDVNgw7D+yZ7y0B4S95gIi0rcOT+E9w765QaEhNPyB7Ij9BUccP7kTglWpGOQ==",
+      "path": "plugin.firebase.auth/2.0.4",
+      "hashPath": "plugin.firebase.auth.2.0.4.nupkg.sha512"
+    },
+    "Plugin.Firebase.CloudMessaging/2.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IEi4lOt16txQejE8vUvDqbMIYlpJ35jIOl8+Q5wZz2uvnlqnmYfmGGvrQdq8rCxbGWQ1zqbXYEN2aVoJWXFRPQ==",
+      "path": "plugin.firebase.cloudmessaging/2.0.3",
+      "hashPath": "plugin.firebase.cloudmessaging.2.0.3.nupkg.sha512"
+    },
+    "Plugin.Firebase.Core/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bO4LOnP45OToY2PHkeqSi9TFCKQaRmPLnmxQHeeiXCNLD8iNFqAs2MEFyAPQ47SANQJo4skRNsxHpmAtlexT4g==",
+      "path": "plugin.firebase.core/2.0.1",
+      "hashPath": "plugin.firebase.core.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.Crashlytics/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dLvluooXZlcDMUjgRj8rMCHr0tGE4pV5Lxl6eXuTlIfHQVR1zFoLerU1/PlebdKVKwV3RJ37CGqSLnm9auEFyg==",
+      "path": "plugin.firebase.crashlytics/2.0.1",
+      "hashPath": "plugin.firebase.crashlytics.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.DynamicLinks/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-E83giZ9O2Em4e7RTr0/5LQ5F9C/xPwb40Vinspe36ax8gSIHYCFUkN3zEE80mqcVlSOIUMTxoNPiidWy8O2kdQ==",
+      "path": "plugin.firebase.dynamiclinks/2.0.1",
+      "hashPath": "plugin.firebase.dynamiclinks.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.Firestore/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lusYNDgJDnTZH5R0XoGe2utg4hYleOJlB2657eSVy8sghhMLXygcAozghxXfsvjLkaREUSUeJUnDDIiwcwqmig==",
+      "path": "plugin.firebase.firestore/2.0.4",
+      "hashPath": "plugin.firebase.firestore.2.0.4.nupkg.sha512"
+    },
+    "Plugin.Firebase.Functions/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yiTsvMm3VEpFoU15DTLe7PonRdWqtX2bIezeVztkhCqhRmttXZ0H6ty+xP9eLNc9rfy35WkTmdPrVM9ZYhFTRg==",
+      "path": "plugin.firebase.functions/2.0.1",
+      "hashPath": "plugin.firebase.functions.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.RemoteConfig/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sGNaGyuqQJwQqX5FS+9aAHrg/QEIaa3/Ki7Fa2zQFqRCq+ybD+rQIdAsXZeDnjvzYCpva+bG8XLzUzgZ2T5AUg==",
+      "path": "plugin.firebase.remoteconfig/2.0.1",
+      "hashPath": "plugin.firebase.remoteconfig.2.0.1.nupkg.sha512"
+    },
+    "Plugin.Firebase.Storage/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zbkxZYaDusYWvNId9mTLfSqAwoZoLiZqNH7qeyub5kvf+cxl18/mKf4L7NJTZXvEROvoyWmqDOdIjBOoImNrKA==",
+      "path": "plugin.firebase.storage/2.0.1",
+      "hashPath": "plugin.firebase.storage.2.0.1.nupkg.sha512"
+    },
+    "sqlite-net-pcl/1.9.172": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-go533+huyvg5bOMmCpX+DyvLrcVRiEBIpqEiDHgXRijWIBBNkWnyMr/w+5ZzrUArKY+4ApucsbBnFtP3QITrJg==",
+      "path": "sqlite-net-pcl/1.9.172",
+      "hashPath": "sqlite-net-pcl.1.9.172.nupkg.sha512"
+    },
+    "SQLitePCLRaw.bundle_green/2.1.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Oyqx3Qi+ZIQVZUSGqRLjJkDnw3h0GwOxfxRQyKms7JOK8GiDJDW/xWbYPqIbUSP0WFZCYYuL9lMOeVK6XfRMIQ==",
+      "path": "sqlitepclraw.bundle_green/2.1.8",
+      "hashPath": "sqlitepclraw.bundle_green.2.1.8.nupkg.sha512"
+    },
+    "SQLitePCLRaw.core/2.1.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jre/gajSA2Bz3kzYD8DxMpJehAtxY5/V2UE/OR0v48zY122hJOXBvGumV+/zEMg1l0lEVFJfJCpkJGQp7GBwRw==",
+      "path": "sqlitepclraw.core/2.1.8",
+      "hashPath": "sqlitepclraw.core.2.1.8.nupkg.sha512"
+    },
+    "SQLitePCLRaw.lib.e_sqlite3/2.1.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YQnIGZiMskhTogTiZfNe8Y1SK3Tke0JKnLHyPMQjDCa0I/MNsDoEE2fb4g/MZ1MKAn/A66wNxcLvwAC2dr6XPQ==",
+      "path": "sqlitepclraw.lib.e_sqlite3/2.1.8",
+      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.1.8.nupkg.sha512"
+    },
+    "SQLitePCLRaw.provider.e_sqlite3/2.1.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g5pnvmUereQirZkJGbZiOR2Y9bBlhHVt7Vgmnu3CGq00VdyGfD9hyQN0f8yrrSfFfgtbuxWDw2VTdDAOuMZEzQ==",
+      "path": "sqlitepclraw.provider.e_sqlite3/2.1.8",
+      "hashPath": "sqlitepclraw.provider.e_sqlite3.2.1.8.nupkg.sha512"
+    },
+    "System.Memory/4.5.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==",
+      "path": "system.memory/4.5.3",
+      "hashPath": "system.memory.4.5.3.nupkg.sha512"
+    },
+    "System.Speech/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CNuiA6vb95Oe5PRjClZEBiaju31vwB8OIeCgeSBXyZL6+MS4RVVB2X/C11z0xCkooHE3Vy91nM2z76emIzR+sg==",
+      "path": "system.speech/8.0.0",
+      "hashPath": "system.speech.8.0.0.nupkg.sha512"
     },
     "Microsoft.Web.WebView2.Core.Projection/1.0.3179.45": {
       "type": "reference",
